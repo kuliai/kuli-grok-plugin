@@ -1,0 +1,12 @@
+{
+  "name": "kuli",
+  "version": "0.1.7",
+  "description": "Influencer marketing for brand teams: find and vet creators, manage lists, track campaigns, draft outreach.",
+  "author": {
+    "name": "Kuli",
+    "url": "https://kuli.one/"
+  },
+  "homepage": "https://kuli.one/",
+  "license": "MIT",
+  "keywords": ["kuli", "kuli mcp", "kuli scouts", "kuli creators", "kuli campaigns"]
+}
